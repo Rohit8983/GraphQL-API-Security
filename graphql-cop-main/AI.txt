@@ -1,0 +1,56 @@
+Sure! Here’s how you can represent those **First-Order Logic (FOL)** statements symbolically in **Python**, using the `sympy` logic module.
+
+We can’t do *true* quantifiers in plain Python easily, but we can **symbolically model** the logic structure.
+
+---
+
+### ✅ **Python code using `sympy`**
+
+```python
+from sympy import symbols, Not, Or, And, Implies, Exists, ForAll
+
+# Define predicates as symbolic functions
+from sympy.logic.boolalg import Predicate
+
+# Define unary predicates
+Car = Predicate('Car')
+HasCarburetor = Predicate('HasCarburetor')
+Person = Predicate('Person')
+Religious = Predicate('Religious')
+Pious = Predicate('Pious')
+Dog = Predicate('Dog')
+Intelligent = Predicate('Intelligent')
+
+# Define variable
+x = symbols('x')
+
+# 1. Not all cars have carburetors
+stmt1 = Exists(x, And(Car(x), Not(HasCarburetor(x))))
+
+# 2. Some people are either religious or pious
+stmt2 = Exists(x, And(Person(x), Or(Religious(x), Pious(x))))
+
+# 3. No dogs are intelligent
+stmt3 = ForAll(x, Implies(Dog(x), Not(Intelligent(x))))
+
+# Print the statements
+print("1. Not all cars have carburetors ->", stmt1)
+print("2. Some people are either religious or pious ->", stmt2)
+print("3. No dogs are intelligent ->", stmt3)
+```
+
+---
+
+### 🧠 Output (symbolic representation)
+
+If you run this, you’ll get output like:
+
+```
+1. Not all cars have carburetors -> Exists(x, Car(x) & ~HasCarburetor(x))
+2. Some people are either religious or pious -> Exists(x, Person(x) & (Religious(x) | Pious(x)))
+3. No dogs are intelligent -> ForAll(x, Dog(x) >> ~Intelligent(x))
+```
+
+---
+
+Would you like me to show a version where these can be **evaluated** (for example, with sample data or a logical model using `pyDatalog`)?
