@@ -203,6 +203,6 @@ You can fork the repository, enhance detection logic, or add new vulnerability t
 
 ---
 
-Would you like me to personalize this README with your name, GitHub profile, and repository link to make it portfolio-ready?
+
 
 
