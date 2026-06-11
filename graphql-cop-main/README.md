@@ -203,5 +203,6 @@ You can fork the repository, enhance detection logic, or add new vulnerability t
 
 ---
 
-Would you like me to rewrite this README with **your name (Rohit Punne)** and **your project link** (for example, if you’ve forked or customized GraphQL Cop for your own GitHub repo)?
-I can adjust the credits and title to make it personalized and professional for your portfolio.
+Would you like me to personalize this README with your name, GitHub profile, and repository link to make it portfolio-ready?
+
+
