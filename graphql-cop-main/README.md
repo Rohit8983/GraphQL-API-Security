@@ -201,7 +201,7 @@ You can fork the repository, enhance detection logic, or add new vulnerability t
 * [GraphQL Specification](https://spec.graphql.org/)
 * [GraphQL Cop Repository](https://github.com/dolevf/graphql-cop)
 
----
+
 
 
 
